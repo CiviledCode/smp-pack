@@ -399,6 +399,11 @@ hash = "01aa15f05037f6d9ee92007ddfe9e5584ad2f07a24456e1cbadd86f9f2173c88"
 metafile = true
 
 [[files]]
+file = "mods/cardinal-components-api.pw.toml"
+hash = "0ed502ad7d53ca1936079cb7508b2e085909610ac51337fff2a3ce0fa6dcae28"
+metafile = true
+
+[[files]]
 file = "mods/cit-resewn.pw.toml"
 hash = "306076a0a0ed006dc6b19892ae46059233661120efa9d01b7185861c533a4593"
 metafile = true
@@ -469,6 +474,11 @@ hash = "5f7537e9f19357e3a5bcc077725f15a1694fb9f67c4cdfd96f3b993a85e397f1"
 metafile = true
 
 [[files]]
+file = "mods/decorationx-christmas.pw.toml"
+hash = "307a4a715e67b7d6a3610576ae3af3fffbee9d8b9836ac9470e06650dcfe53f8"
+metafile = true
+
+[[files]]
 file = "mods/delightful-creators-fabric.pw.toml"
 hash = "8bbfe44f699261ed4f1bec57aca21666bba0f3d2176ccb2a26924ddac8bd86ce"
 metafile = true
@@ -496,6 +506,16 @@ metafile = true
 [[files]]
 file = "mods/fabric-api.pw.toml"
 hash = "f42dcc815231697e3d5038e7e34e2ef6637a7bf3e2fe077e4eafb0488f871b9a"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "1811d49906aa7a1e7f1230535c6fec91be45129d028f7900cf35571a497e42b3"
+metafile = true
+
+[[files]]
+file = "mods/fairy-lights-fabric.pw.toml"
+hash = "b84047d91cb99449ce387cff5f230bf22c4ed823427098dabce1194ae9330bd4"
 metafile = true
 
 [[files]]
@@ -534,6 +554,11 @@ hash = "7d60672df0dff49d05b7979ecfb7ba7cb4d43dd7abd048868cb5667a3b04090e"
 metafile = true
 
 [[files]]
+file = "mods/gravity-api-fork.pw.toml"
+hash = "4744eec2487b3cc307ceaa93d1a1c021d06d3734da513437558701a737797e85"
+metafile = true
+
+[[files]]
 file = "mods/grxm-end-city-density.pw.toml"
 hash = "67d8342b915e9254b57cd7a29bc11c4c7c663b1891605fc2d1484625612d6c83"
 metafile = true
@@ -559,6 +584,15 @@ hash = "fa8cf971776ad38e2ccca64ab565f75e1acb73e64ab479d14bfb08fc1a07104c"
 metafile = true
 
 [[files]]
+file = "mods/hexcasting-fabric-1.20.1-0.11.4+grxm.1.jar"
+hash = "1954369bbb5994a595193d3a671ecf6a9056156f136d5455af99a8f3eca2bd34"
+
+[[files]]
+file = "mods/hexodus.pw.toml"
+hash = "62b3bb27578fafd17c6dba935eac153a17f9d267f7d7be718ed8844e9fb411ac"
+metafile = true
+
+[[files]]
 file = "mods/icys-better-horses.pw.toml"
 hash = "3da3a6ffecc4de25ff3c970d14a3f77e102a44753465d4a671000aa706f22086"
 metafile = true
@@ -576,6 +610,11 @@ metafile = true
 [[files]]
 file = "mods/indium.pw.toml"
 hash = "cb85864ff2d3936a5ab4f7e7ccf763dbda0153412ba52c95a63b29677a012aaf"
+metafile = true
+
+[[files]]
+file = "mods/inline.pw.toml"
+hash = "77705ea58913cad0baa1964f8ba1a37b2fdf640b955a70f4bc1ad985cdd14a5f"
 metafile = true
 
 [[files]]
@@ -644,8 +683,23 @@ hash = "f7cc92b62ddea918624ece8bab499bdb3829d13b16551f0df0377b7a0c51841b"
 metafile = true
 
 [[files]]
+file = "mods/patchouli.pw.toml"
+hash = "b087d57e8f876873a4eaeacdb80166c03e5158fa95cb15ffe6aa9571b76bf9d2"
+metafile = true
+
+[[files]]
+file = "mods/paucal.pw.toml"
+hash = "49ef3ff0a74c6338f2160c4ee683ae34f745a38c0c87f2d7527e4f88406113fe"
+metafile = true
+
+[[files]]
 file = "mods/rechiseled.pw.toml"
 hash = "c50d788d6c4c48e06d9174dbaf7361b0dad0b8dc9294294b7d446fa4f13f8702"
+metafile = true
+
+[[files]]
+file = "mods/replaymod.pw.toml"
+hash = "8b1f5a4ddb33a561b5f7c8067c90da759bee5919e99275587a5d1799fe461064"
 metafile = true
 
 [[files]]

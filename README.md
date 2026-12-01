@@ -2,7 +2,7 @@
 
 ![GRXM SMP icon](assets/grxmsmp.png)
 
-A single-server Fabric 1.20.1 survival pack. The existing world is preserved; there is no Velocity proxy, cross-server inventory service, or experimental world conversion. Minecraft and Fabric Loader stay pinned to 1.20.1 and 0.18.3. This repository is the authoritative client/server mod manifest; world data, player lists, credentials, and backups stay off GitHub.
+A single-server Fabric 1.20.1 survival pack using Fabric Loader 0.19.5 and Java 17. The existing world is preserved; there is no Velocity proxy, cross-server inventory service, or experimental world conversion. This repository is the authoritative client/server mod manifest; world data, player lists, credentials, and backups stay off GitHub.
 
 ## Play
 
@@ -15,6 +15,18 @@ Before every launch, packwiz downloads the latest pinned mods and managed config
 Bliss 2.1.2 and Complementary Unbound r5.8.1 are bundled as optional client-side shader choices, alongside the original Particle Rain 3.0.6 cosmetic mod. Shaders remain disabled by default so friends can opt in under **Options → Video Settings → Shader Packs** in Iris according to their GPU. Particle Rain and shader packs are never installed on the dedicated server. Distant Horizons and the old multi-server integrations remain excluded. Euphoria Patches 1.9.3 adds an optional patched variant of Complementary r5.8.1; shaders remain disabled by default. Sodium, Lithium, FerriteCore, ModernFix, Entity Culling, and ImmediatelyFast provide conservative performance improvements; spark is available for diagnosis. Content mods such as Create, Backpacked, BetterEnd, BetterNether, Camerapture, and Farmer's Delight Refabricated are retained because the world depends on them. Do not remove world-content mods as a performance shortcut.
 
 The supplied 64×64 GRXM SMP artwork is the server-list icon, Prism instance icon, and repository pack branding. Existing instances receive pack updates on next launch. For Prism's launcher-level icon, change the icon manually using the artwork, or import the updated ZIP as a new instance and keep your original until you have transferred any local settings.
+
+## Release 1.8.0: Hex Casting, decorations and replay recording
+
+**Existing players must update Fabric Loader before joining:** quit Minecraft, open **Edit Instance → Version**, select Fabric Loader and change it to **0.19.5** (use Install Fabric if the launcher offers that action instead). Keep Minecraft **1.20.1** and Java **17**. Relaunch to receive the managed mods. Packwiz does not change an existing instance's loader component. New imports of the normal launcher ZIP select 0.19.5 automatically; reimporting is not required for existing instances.
+
+Adds Fairy Lights 1.1.5, DecorationX: Christmas 1.2.0, Hex Casting 0.11.4+grxm.1, Hexodus 1.0.0 and its Gravity Changer 1.1.2 dependency on both sides, plus client-only ReplayMod 2.6.23. Required Hex Casting libraries are Inline 1.2.2, Cardinal Components API 5.2.3, Fabric Language Kotlin 1.14.2+kotlin.2.4.21, Patchouli 85 and PAUCAL 0.6.0. The previously published Axiom 6.1.5 and WorldEdit 7.2.15 definitions are included in this coordinated server deployment. All previous mod pins remain unchanged; world data and operator settings are preserved.
+
+Hex Casting is a directly indexed custom JAR built from upstream 0.11.4 with the resource-loading fix from PR 1339. It replaces—not supplements—the official Modrinth entry, preserving Rechiseled and fixing the observed singleplayer join failure. The [custom build manual](custom-mods/hexcasting/README.md) owns source provenance and rebuild instructions. Adding Hex Casting addons can reintroduce the official dependency definition; do not ship both JARs.
+
+**Known replay-viewer limitation:** recording and playback were exercised by the operator, but opening an inventory-related screen during playback crashed through EMI → Backpacked → Framework because the server configuration was not linked. Avoid those screens in the replay viewer; this is a workaround, not a fix. WTHIT/Inline text-style exceptions and simulated-connection Voice Chat/Axiom warnings were also observed. Do not remove world-content mods from a real save as a playback workaround. The operator approved deployment with this known crash and broader new-mod gameplay/authenticated multiplayer acceptance still outstanding; startup and updater verification are not those gameplay checks.
+
+Fresh side-specific installation and unchanged repeat updates verified 86 client JARs and 65 server JARs, including exactly one patched Hex Casting copy and no ReplayMod on the server. A disposable full-pack dedicated server reached readiness on Minecraft 1.20.1 / Loader 0.19.5 / Java 17 and completed an all-dimension save and clean exit. These checks do not establish replay-screen safety, addon gameplay, or compatibility of existing machines and inventories after a player joins.
 
 ## Release 1.7.0: End exploration
 

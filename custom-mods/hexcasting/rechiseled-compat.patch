@@ -1,0 +1,32 @@
+diff --git a/Fabric/build.gradle b/Fabric/build.gradle
+index 0d6911a6d..b8841c7e3 100644
+--- a/Fabric/build.gradle
++++ b/Fabric/build.gradle
+@@ -167,0 +168 @@ processResources {
++    from rootProject.file('LICENSE.txt')
+diff --git a/Fabric/src/main/java/at/petrak/hexcasting/fabric/mixin/FabricMixinReloadableServerResources.java b/Fabric/src/main/java/at/petrak/hexcasting/fabric/mixin/FabricMixinReloadableServerResources.java
+index 70b6bc211..9569798ff 100644
+--- a/Fabric/src/main/java/at/petrak/hexcasting/fabric/mixin/FabricMixinReloadableServerResources.java
++++ b/Fabric/src/main/java/at/petrak/hexcasting/fabric/mixin/FabricMixinReloadableServerResources.java
+@@ -5,0 +6 @@ import at.petrak.hexcasting.mixin.accessor.AccessorLootTable;
++import com.llamalad7.mixinextras.injector.ModifyReturnValue;
+@@ -13,2 +13,0 @@ import org.spongepowered.asm.mixin.injection.At;
+-import org.spongepowered.asm.mixin.injection.Inject;
+-import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
+@@ -22,3 +21,3 @@ public class FabricMixinReloadableServerResources {
+-    @Inject(method = "loadResources", at = @At("RETURN"), cancellable = true)
+-    private static void onLoadResources(CallbackInfoReturnable<CompletableFuture<ReloadableServerResources>> cir) {
+-        cir.setReturnValue(cir.getReturnValue().thenApply((rsr) -> {
++    @ModifyReturnValue(method = "loadResources", at = @At("RETURN"))
++    private static CompletableFuture<ReloadableServerResources> onLoadResources(CompletableFuture<ReloadableServerResources> future) {
++        return future.thenApply((rsr) -> {
+@@ -38 +37 @@ public class FabricMixinReloadableServerResources {
+-        }));
++        });
+diff --git a/gradle.properties b/gradle.properties
+index e33af7cfc..40fb0f660 100644
+--- a/gradle.properties
++++ b/gradle.properties
+@@ -13 +13 @@ kotlinVersion=2.2.21
+-modVersion=0.11.4
++modVersion=0.11.4+grxm.1

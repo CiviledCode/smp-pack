@@ -1,0 +1,13 @@
+name = "DecorationX: Christmas"
+filename = "decorationx_christmas-1.2.0+fabric-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7COzXwtc/versions/O5fdVq64/decorationx_christmas-1.2.0%2Bfabric-1.20.1.jar"
+hash-format = "sha512"
+hash = "05e9ec796b424e80ddc3122a1bfa1670d5e87d8d16ade62974db99384dc311b7b1f426747957003288bb7a8bf23731f26196547c07ebaee27ba4751f48c3674f"
+
+[update]
+[update.modrinth]
+mod-id = "7COzXwtc"
+version = "O5fdVq64"

@@ -1,13 +1,13 @@
 name = "GRXM SMP"
 author = "Civiled"
-version = "1.7.0"
+version = "1.8.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "3b2408bdb4e8e2031580963dc5cca692a5dce242672922730668c3c3fcc72d84"
+hash = "8e85b3ee3847c1def28d64fb063f792139ff4bef2443d5b965be85f901661dc2"
 
 [versions]
-fabric = "0.18.3"
+fabric = "0.19.5"
 minecraft = "1.20.1"
