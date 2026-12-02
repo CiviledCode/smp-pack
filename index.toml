@@ -783,9 +783,8 @@ hash = "810c63c5de675c9cb2f29c4e63231ae4d35d83f906d3279ac5c7a83132fe387c"
 metafile = true
 
 [[files]]
-file = "mods/wthit.pw.toml"
-hash = "2ec043d87a6ff41e5a49a34b648e96abc8ac42e21b921ad8f755634703a1b3ba"
-metafile = true
+file = "mods/wthit-1.20.1-fabric-8.21.1+grxm.1.jar"
+hash = "c66b0a0b23773a242476e8ce028f78980f8bbd8e3769561581c5b925484ab632"
 
 [[files]]
 file = "mods/xaeros-world-map.pw.toml"

@@ -16,6 +16,10 @@ Bliss 2.1.2 and Complementary Unbound r5.8.1 are bundled as optional client-side
 
 The supplied 64×64 GRXM SMP artwork is the server-list icon, Prism instance icon, and repository pack branding. Existing instances receive pack updates on next launch. For Prism's launcher-level icon, change the icon manually using the artwork, or import the updated ZIP as a new instance and keep your original until you have transferred any local settings.
 
+## WTHIT text-style cache fix
+
+The pack replaces WTHIT 8.21.1 with `8.21.1+grxm.1`. WTHIT's runtime formatter cache is now transient, so old serialized styles are ignored and rebuilt normally instead of being reconstructed without Inline's initialized state. Existing tooltip preferences are retained; no config deletion or Inline change is required. The operator confirmed the local client fix works. Fully quit and relaunch your managed instance to receive it. The [WTHIT patch manual](custom-mods/wthit/README.md) explains the exact artifact change, rebuild and regression checks. This does not fix the separate Backpacked/Framework replay-viewer crash. Publication updates clients; it does not imply a live-server deployment.
+
 ## Release 1.8.0: Hex Casting, decorations and replay recording
 
 **Existing players must update Fabric Loader before joining:** quit Minecraft, open **Edit Instance → Version**, select Fabric Loader and change it to **0.19.5** (use Install Fabric if the launcher offers that action instead). Keep Minecraft **1.20.1** and Java **17**. Relaunch to receive the managed mods. Packwiz does not change an existing instance's loader component. New imports of the normal launcher ZIP select 0.19.5 automatically; reimporting is not required for existing instances.
